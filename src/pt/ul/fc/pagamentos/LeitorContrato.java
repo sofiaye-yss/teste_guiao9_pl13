@@ -5,13 +5,6 @@ public class LeitorContrato {
 
     public static void analisarSaldo() {
         System.out.println("A analisar saldo");
-        // NOTA: este atraso estava aqui para testar o programa com muita carga.
-        // Deve ser retirado antes de publicar o código. Senão o programa fica
-        // muito lento.
-        long fim = System.nanoTime() + 10000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         aprovarProduto();
     }
 
